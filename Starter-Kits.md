@@ -1,0 +1,1 @@
+-   [Static html starter](https://github.com/a7sc11u/tailwind-compositor-starter-static)
