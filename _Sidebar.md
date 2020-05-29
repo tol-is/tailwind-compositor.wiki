@@ -1,1 +1,0 @@
-- [Motivation](https://github.com/a7sc11u/tailwind-compositor/wiki/Motivation)
